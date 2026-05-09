@@ -1,0 +1,4 @@
+Streamlit
+Pandas
+plotly
+Matplotlib
